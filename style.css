@@ -17,7 +17,7 @@
 
 .logo {
     float: left;
-    width: 50%;
+    width: 40%;
 }
 
 .logo img {
@@ -28,16 +28,18 @@
 
 .nav_side {
     float: right;
-    width: 45%;
+    width: 55%;
     margin-top: 20px;
+    white-space: nowrap;
 }
 
 .nav_side a {
     text-decoration: none;
     margin-right: 10px;
-    margin-left: 22px;
+    margin-left: 15px;
     margin-top: 20px;
     padding-top: 20px;
+    padding-left: 10px;
     padding-left: 15px;
     color: rgb(37, 0, 19);
     font-weight: bold;
