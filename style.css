@@ -37,7 +37,7 @@
     margin-right: 10px;
     margin-left: 22px;
     margin-top: 20px;
-    padding-top: 20px;
+    padding: 5px;
     padding-left: 15px;
     color: rgb(37, 0, 19);
     font-weight: bold;
@@ -507,8 +507,9 @@
 
 .feed .feed_form form input:focus,
 .feed .feed_form form textarea:focus {
-    border-color: #cc005f;
-    outline: none;
+    border: 2px solid rgb(212, 0, 106);
+    background-color: #fff;
+    transition: 0.3s;
 }
 
 .feed .feed_form form button {
@@ -685,6 +686,28 @@ footer p {
     font-size: 15px;
     font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
     line-height: 25px;
+}
+/* Contribution */
+.newsletter {
+    background-color: rgb(255, 226, 243);
+    padding: 50px;
+    text-align: center;
+    font-family: Avantgarde, sans-serif;
+}
+.newsletter h2 { color: rgb(92, 0, 47); margin-bottom: 10px; }
+.newsletter input {
+    padding: 10px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.newsletter_btn {
+    padding: 10px 20px;
+    background-color: rgb(92, 0, 47);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
 }
 
 /*--------------------------------------------CATERING---------------------------------------*/
