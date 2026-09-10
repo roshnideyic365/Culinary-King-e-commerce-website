@@ -26,6 +26,10 @@
             <a href="summer.html">SUMMER SALE</a>
             <a href="catering.html">CATERING</a>
             <a href="contact.html">CONTACT</a>
+            <a href="wishlist.html" class="nav-wishlist-link" aria-label="My Wishlist">
+                <i class="fa fa-heart"></i> WISHLIST
+                <span class="wishlist-badge" style="display:none;">0</span>
+            </a>
         </div>
     </nav>
     <!-- ----------------------------------------FIRST CAROUSEL----------------------------------------------------->
@@ -125,50 +129,62 @@
         <h2>BEST SELLERS</h2>
         <div class="product_container">
 
-            <div class="item">
+            <div class="item product-card">
                 <div class="item_img">
-                    <img src="images/char.jpg">
+                    <img src="images/char.jpg" alt="Charcuterie Collection">
+                    <button class="wishlist-heart" data-id="charcuterie" aria-pressed="false" title="Add to Wishlist">
+                        <i class="fa fa-heart"></i>
+                    </button>
                 </div>
                 <div class="item_content">
                     <h3>THE CHARCUTERIE COLLECTION</h3>
                     <p>"Cure" their charcuterie obsession</p>
-                    <br><br><br>
+                    <span class="product-price">$48.99</span>
                     <a href="#">CHOOSE OPTIONS</a>
                 </div>
             </div>
 
-            <div class="item">
+            <div class="item product-card">
                 <div class="item_img">
-                    <img src="images/bacon.jpg">
+                    <img src="images/bacon.jpg" alt="Soft Pretzel Pairing Club">
+                    <button class="wishlist-heart" data-id="pretzel" aria-pressed="false" title="Add to Wishlist">
+                        <i class="fa fa-heart"></i>
+                    </button>
                 </div>
                 <div class="item_content">
                     <h3>SOFT PRETZEL PAIRING CLUB</h3>
                     <p>The ultimate Philly pretzel experience, delivered monthly</p>
-                    <br><br>
+                    <span class="product-price">$34.99</span>
                     <a href="#">CHOOSE OPTIONS</a>
                 </div>
             </div>
 
-            <div class="item">
+            <div class="item product-card">
                 <div class="item_img">
-                    <img src="images/hot.jpg">
+                    <img src="images/hot.jpg" alt="Hot Sauce Gift Box">
+                    <button class="wishlist-heart" data-id="hotsauce" aria-pressed="false" title="Add to Wishlist">
+                        <i class="fa fa-heart"></i>
+                    </button>
                 </div>
                 <div class="item_content">
                     <h3>HOT SAUCE GIFT BOX</h3>
                     <p>For the adventurous heat lover, this quintet packs a fiery, flavor-filled punch</p>
-                    <br><br>
+                    <span class="product-price">$29.99</span>
                     <a href="#">CHOOSE OPTIONS</a>
                 </div>
             </div>
 
-            <div class="item">
+            <div class="item product-card">
                 <div class="item_img">
-                    <img src="images/cake.jpg">
+                    <img src="images/cake.jpg" alt="Appetizing Cakes">
+                    <button class="wishlist-heart" data-id="cakes" aria-pressed="false" title="Add to Wishlist">
+                        <i class="fa fa-heart"></i>
+                    </button>
                 </div>
                 <div class="item_content">
                     <h3>APPETIZING CAKES</h3>
                     <p>We deliver delicious cakes of a wide range of flavours which is nothing but the best of the rest desserts</p>
-                    <br><br>
+                    <span class="product-price">$42.99</span>
                     <a href="#">CHOOSE OPTIONS</a>
                 </div>
             </div>
@@ -260,6 +276,7 @@
  <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
 <!-- Latest compiled and minified JavaScript -->
 <script src="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js" integrity="sha384-aJ21OjlMXNL5UyIl/XNwTMqvzeRMZH2w8c5cRVpzpU8Y5bApTppSuUkhZXN0VxHd" crossorigin="anonymous"></script>
+<script src="wishlist.js"></script>
 <script type="text/javascript">
     const scriptURL = 'https://script.google.com/macros/s/AKfycbzmY7HJmUEupsd8UBLj-aTxEsPcKQEWFYaxFA44IcIYrYCjanY1WcTF4zyKYXFQubtbTA/exec'
             const form = document.forms['submit-googlesheet']

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="initial-scale=1.0">
+    <meta name="description" content="Your Culinary King Wishlist — track saved items and monitor price changes over time.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css" integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap-theme.min.css" integrity="sha384-6pzBo3FDv/PJ8r2KRkGHifhEocL+1X2rVCTTkUfGk7/0pbek5mMa1upzvWbrUbOZ" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>My Wishlist — Culinary King</title>
+</head>
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="nav nav_top">
+        <div class="logo">
+            <a href="index.html"><img src="images/logo.png" width="250"></a>
+        </div>
+        <div class="nav_side">
+            <a href="about.html">ABOUT US</a>
+            <a href="summer.html">SUMMER SALE</a>
+            <a href="catering.html">CATERING</a>
+            <a href="contact.html">CONTACT</a>
+            <a href="wishlist.html" class="nav-wishlist-link active-page" aria-label="My Wishlist">
+                <i class="fa fa-heart"></i> WISHLIST
+                <span class="wishlist-badge" style="display:none;">0</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- ========== HERO BANNER ========== -->
+    <div class="wishlist-hero">
+        <div class="wishlist-hero-content">
+            <div class="wishlist-hero-icon">
+                <i class="fa fa-heart"></i>
+            </div>
+            <h1>My Wishlist</h1>
+            <p>Items you love, saved for later. Track price changes and shop when the time is right.</p>
+        </div>
+        <div class="wishlist-hero-wave">
+            <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#fff"/>
+            </svg>
+        </div>
+    </div>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <main class="wishlist-main">
+
+        <!-- Controls bar -->
+        <div class="wishlist-controls" id="wishlist-controls" style="display:none;">
+            <div class="wishlist-summary">
+                <span id="wishlist-count-text">0 items saved</span>
+                <span class="wishlist-dot">•</span>
+                <span class="wishlist-hint"><i class="fa fa-info-circle"></i> Prices update each visit to reflect market changes</span>
+            </div>
+            <button class="wishlist-clear-btn" id="clear-all-btn" onclick="clearAllWishlist()">
+                <i class="fa fa-trash"></i> Clear All
+            </button>
+        </div>
+
+        <!-- Wishlist grid -->
+        <div class="wishlist-grid" id="wishlist-grid"></div>
+
+        <!-- Empty state -->
+        <div class="wishlist-empty" id="wishlist-empty" style="display:none;">
+            <div class="wishlist-empty-icon">
+                <i class="fa fa-heart-o"></i>
+            </div>
+            <h2>Your wishlist is empty</h2>
+            <p>Explore our delicious selection and tap the <i class="fa fa-heart" style="color: rgb(212,0,106);"></i> icon on any product to save it here.</p>
+            <a href="index.html" class="wishlist-shop-btn">
+                <i class="fa fa-shopping-bag"></i> Browse Products
+            </a>
+        </div>
+
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <div class="footer_logo">
+            <a href="index.html"><img src="images/logo.png" width="250"></a>
+        </div>
+        <div class="pages">
+            <h3>Customer Care</h3>
+            <a href="about.html">About Us</a>|
+            <a href="summer.html">Summer Sale</a>|
+            <a href="catering.html">Catering</a>|
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="doc">
+            <h3>Documents</h3>
+            <a href="#">Privacy Policy</a>|
+            <a href="#">Terms of Use</a>|
+            <a href="#">Refund Policy</a>
+        </div>
+        <div class="social">
+            <h3>Follow Us</h3>
+            <a href="https://www.facebook.com/" target="_blank"><i class="fa fa-facebook" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/" target="_blank"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
+            <a href="#"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+            <a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a>
+        </div>
+        <div class="contact">
+            <h3>Contact Us</h3>
+            <a href="https://api.WhatsApp.com/send?phone=+910000000000" target="_blank"><i class="fa fa-whatsapp" aria-hidden="true"></i></a>
+            <a href="tel: +910000000000"><i class="fa fa-phone" aria-hidden="true"></i></a>
+            <a href="mailto: roshnideyic365@gmail.com"><i class="fa fa-envelope-o" aria-hidden="true"></i></a>
+        </div>
+        <hr>
+        <p>Copyright &copy; 2021 Culinary King. All rights reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js" integrity="sha384-aJ21OjlMXNL5UyIl/XNwTMqvzeRMZH2w8c5cRVpzpU8Y5bApTppSuUkhZXN0VxHd" crossorigin="anonymous"></script>
+    <script src="wishlist.js"></script>
+    <script>
+        function formatDate(iso) {
+            const d = new Date(iso);
+            return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+        }
+
+        function getPriceBadgeHTML(change) {
+            if (change.direction === 'down') {
+                return `<span class="price-badge price-down">
+                    <i class="fa fa-arrow-down"></i> ${change.label}
+                </span>`;
+            } else if (change.direction === 'up') {
+                return `<span class="price-badge price-up">
+                    <i class="fa fa-arrow-up"></i> ${change.label}
+                </span>`;
+            } else {
+                return `<span class="price-badge price-same">
+                    <i class="fa fa-minus"></i> No Change
+                </span>`;
+            }
+        }
+
+        function buildWishlistCard(item, index) {
+            const currentPrice = getCurrentPrice(item.id);
+            const change = getPriceChange(item.priceAtAdd, currentPrice);
+            const priceBadge = getPriceBadgeHTML(change);
+            const dateAdded = formatDate(item.addedAt);
+
+            const priceDisplay = change.direction === 'down'
+                ? `<span class="price-original">$${item.priceAtAdd.toFixed(2)}</span>
+                   <span class="price-current price-current-down">$${currentPrice.toFixed(2)}</span>`
+                : change.direction === 'up'
+                ? `<span class="price-original">$${item.priceAtAdd.toFixed(2)}</span>
+                   <span class="price-current price-current-up">$${currentPrice.toFixed(2)}</span>`
+                : `<span class="price-current">$${currentPrice.toFixed(2)}</span>`;
+
+            return `
+            <div class="wishlist-card" id="card-${item.id}" style="animation-delay: ${index * 0.08}s">
+                <div class="wishlist-card-img-wrap">
+                    <img src="${item.image}" alt="${item.name}" class="wishlist-card-img" loading="lazy">
+                    <button class="wishlist-remove-btn" onclick="removeItem('${item.id}')" title="Remove from Wishlist" aria-label="Remove ${item.name} from wishlist">
+                        <i class="fa fa-times"></i>
+                    </button>
+                    ${priceBadge}
+                </div>
+                <div class="wishlist-card-body">
+                    <h3 class="wishlist-card-title">${item.name}</h3>
+                    <p class="wishlist-card-desc">${item.description}</p>
+                    <div class="wishlist-card-prices">
+                        <div class="price-labels">
+                            <span class="price-label">Added at</span>
+                            <span class="price-label">Current</span>
+                        </div>
+                        <div class="price-values">
+                            <span class="price-added">$${item.priceAtAdd.toFixed(2)}</span>
+                            <span class="price-current-val ${change.direction === 'down' ? 'val-down' : change.direction === 'up' ? 'val-up' : ''}">
+                                $${currentPrice.toFixed(2)}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="wishlist-card-meta">
+                        <span class="wishlist-card-date"><i class="fa fa-calendar"></i> Saved ${dateAdded}</span>
+                    </div>
+                    <div class="wishlist-card-actions">
+                        <a href="index.html" class="wishlist-view-btn">
+                            <i class="fa fa-eye"></i> View Product
+                        </a>
+                        <button class="wishlist-delete-btn" onclick="removeItem('${item.id}')">
+                            <i class="fa fa-heart-o"></i> Remove
+                        </button>
+                    </div>
+                </div>
+            </div>`;
+        }
+
+        function renderWishlist() {
+            const list = getWishlist();
+            const grid = document.getElementById('wishlist-grid');
+            const empty = document.getElementById('wishlist-empty');
+            const controls = document.getElementById('wishlist-controls');
+            const countText = document.getElementById('wishlist-count-text');
+
+            if (list.length === 0) {
+                grid.innerHTML = '';
+                empty.style.display = 'flex';
+                controls.style.display = 'none';
+            } else {
+                empty.style.display = 'none';
+                controls.style.display = 'flex';
+                countText.textContent = list.length === 1 ? '1 item saved' : `${list.length} items saved`;
+                grid.innerHTML = list.map((item, i) => buildWishlistCard(item, i)).join('');
+            }
+
+            updateAllWishlistBadges();
+        }
+
+        function removeItem(productId) {
+            const card = document.getElementById('card-' + productId);
+            if (card) {
+                card.classList.add('removing');
+                setTimeout(() => {
+                    removeFromWishlist(productId);
+                    renderWishlist();
+                }, 400);
+            } else {
+                removeFromWishlist(productId);
+                renderWishlist();
+            }
+        }
+
+        function clearAllWishlist() {
+            if (!confirm('Remove all items from your wishlist?')) return;
+            const cards = document.querySelectorAll('.wishlist-card');
+            cards.forEach((c, i) => {
+                setTimeout(() => c.classList.add('removing'), i * 60);
+            });
+            setTimeout(() => {
+                localStorage.removeItem('ck_wishlist');
+                renderWishlist();
+            }, cards.length * 60 + 420);
+        }
+
+        // Run on page load
+        document.addEventListener('DOMContentLoaded', renderWishlist);
+    </script>
+</body>
+</html>
