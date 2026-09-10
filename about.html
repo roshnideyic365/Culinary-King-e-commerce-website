@@ -5,20 +5,35 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="initial-scale=1.0">
     <title>Culinary King | About Us</title>
-    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Prevent Flash of Unstyled Theme -->
+    <script>
+        (function () {
+            const savedTheme = localStorage.getItem('culinary_theme');
+            if (savedTheme === 'dark' || (!savedTheme && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            } else {
+                document.documentElement.setAttribute('data-theme', 'light');
+            }
+        })();
+    </script>
 </head>
 <body>
     <!-- ----------------------------------------NAVBAR----------------------------------------------------->
     <nav class="nav nav_top">
         <div class="logo">
-            <a href="index.html"><img src="images/logo.png" width="250"></a>
+            <a href="index.html"><img src="images/logo.png" width="250" alt="Culinary King Logo"></a>
         </div>
         <div class="nav_side">
             <a href="about.html">ABOUT US</a>
             <a href="summer.html">SUMMER SALE</a>
             <a href="catering.html">CATERING</a>
             <a href="contact.html">CONTACT</a>
+            <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark/light mode" title="Toggle Theme">
+                <i class="fa fa-moon-o" id="theme-icon"></i>
+            </button>
         </div>
     </nav>
     <!-- -------------------------------------------ABOUT US--------------------------------------------------------->
@@ -38,12 +53,12 @@
     <!-- --------------------------------------------FEED--------------------------------------------------------->
     <div class="feed">
         <h2>WRITE A REVIEW</h2>
-        <div class="feed_form" method="post">
+        <div class="feed_form">
         <form name="submit-googlesheet">
-            <input type="text" name="Name" placeholder="Name"><br>
-            <input type="email" name="Email" placeholder="Email ID"><br>
+            <input type="text" name="Name" placeholder="Name" required><br>
+            <input type="email" name="Email" placeholder="Email ID" required><br>
             <input type="text" name="Number" placeholder="Contact Number"><br>
-            <textarea rows="5" cols="7" name="Review" placeholder="Write your review"></textarea><br>
+            <textarea rows="5" cols="7" name="Review" placeholder="Write your review" required></textarea><br>
             <button type="submit">Submit</button>
         </form>
         </div>
@@ -51,7 +66,7 @@
     <!-- --------------------------------------------FOOTER-------------------------------------------------------->
     <footer>
         <div class="footer_logo">
-            <a href="index.html"><img src="images/logo.png" width="250"></a>
+            <a href="index.html"><img src="images/logo.png" width="250" alt="Culinary King Logo"></a>
         </div>
         <div class="pages">  
             <h3>Customer Care</h3>
@@ -93,7 +108,7 @@
                 .then(response => alert("Thanks you for your valuable feedback!"))
                 .catch(error => console.error('Error!', error.message))
             })
-          
 </script>
+<script src="theme.js"></script>
 </body>
 </html>

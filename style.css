@@ -1,11 +1,95 @@
+/*------------------------------------------------ROOT VARIABLES (LIGHT & DARK THEMES)----------------------------------------*/
+:root {
+    --bg-primary: #ffffff;
+    --bg-secondary: #f8f9fa;
+    --bg-card: #ffffff;
+    --text-primary: rgb(37, 0, 19);
+    --text-secondary: #444444;
+    --text-muted: #777777;
+    --heading-color: rgb(92, 0, 47);
+    --nav-bg: #ffffff;
+    --nav-shadow: 0px 3px 65px 0px rgba(0, 0, 0, 0.15);
+    --accent-color: rgb(212, 0, 106);
+    --accent-hover: rgb(253, 0, 84);
+    --accent-border: rgb(161, 0, 83);
+    --side-btn-border: #000000;
+    --side-btn-color: #000000;
+    --card-shadow: 0px 4px 20px rgba(0, 0, 0, 0.08);
+    --card-hover-shadow: 0px 3px 45px 0px rgba(255, 105, 180, 0.4);
+    --feed-form-bg: rgba(255, 255, 255, 0.95);
+    --input-bg: #ffffff;
+    --input-border: #cccccc;
+    --input-text: #222222;
+    --footer-bg: #000000;
+    --footer-heading: rgb(255, 226, 243);
+    --footer-link: rgba(255, 226, 243, 0.808);
+    --footer-social: rgba(247, 193, 224, 0.904);
+    --footer-copy: rgba(247, 178, 217, 0.726);
+    --hr-color: #e5e5e5;
+    --toggle-btn-bg: #f2f2f6;
+    --toggle-btn-color: #333333;
+    --toggle-btn-border: #dcdce6;
+}
+
+[data-theme="dark"] {
+    --bg-primary: #121216;
+    --bg-secondary: #1a1a22;
+    --bg-card: #1d1d26;
+    --text-primary: #f5f5f7;
+    --text-secondary: #d0d0dc;
+    --text-muted: #8e8e9f;
+    --heading-color: #ff529a;
+    --nav-bg: #16161d;
+    --nav-shadow: 0px 4px 30px 0px rgba(0, 0, 0, 0.7);
+    --accent-color: #ff3385;
+    --accent-hover: #ff66aa;
+    --accent-border: #ff3385;
+    --side-btn-border: #ff529a;
+    --side-btn-color: #ffffff;
+    --card-shadow: 0px 4px 20px rgba(0, 0, 0, 0.5);
+    --card-hover-shadow: 0px 4px 35px 0px rgba(255, 51, 133, 0.45);
+    --feed-form-bg: rgba(26, 26, 34, 0.96);
+    --input-bg: #121217;
+    --input-border: #3d3d52;
+    --input-text: #ffffff;
+    --footer-bg: #0c0c10;
+    --footer-heading: #ff85be;
+    --footer-link: #d9d9e6;
+    --footer-social: #ff85be;
+    --footer-copy: #8f8fa3;
+    --hr-color: #2b2b38;
+    --toggle-btn-bg: #272733;
+    --toggle-btn-color: #ffd700;
+    --toggle-btn-border: #ff529a;
+}
+
+/* Global Transition & Colors */
+html, body {
+    background-color: var(--bg-primary) !important;
+    color: var(--text-primary);
+    transition: background-color 0.3s ease, color 0.3s ease;
+    margin: 0;
+    padding: 0;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid var(--hr-color);
+    margin: 30px 0;
+    transition: border-color 0.3s ease;
+}
+
 /*------------------------------------------------NAVBAR----------------------------------------*/
 .nav {
-    background-color: white;
-    z-index: 9;
+    background-color: var(--nav-bg) !important;
+    z-index: 1000;
     padding-left: 50px;
     padding-right: 50px;
     display: flex;
-    box-shadow: 0px 3px 65px 0px rgba(0, 0, 0, .15);
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: var(--nav-shadow);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
 }
 
 .nav_top {
@@ -17,42 +101,88 @@
 
 .logo {
     float: left;
-    width: 50%;
+    width: 35%;
+    display: flex;
+    align-items: center;
 }
 
 .logo img {
     padding: 8px;
-    width: 30%;
-    margin-left: 10%;
+    width: 230px;
+    max-width: 100%;
+    margin-left: 5%;
+    transition: filter 0.3s ease;
+}
+
+[data-theme="dark"] .logo img {
+    filter: brightness(1.1) drop-shadow(0 0 8px rgba(255, 51, 133, 0.25));
 }
 
 .nav_side {
     float: right;
-    width: 45%;
-    margin-top: 20px;
+    width: 60%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 0;
+    padding: 10px 0;
 }
 
 .nav_side a {
     text-decoration: none;
     margin-right: 10px;
-    margin-left: 22px;
-    margin-top: 20px;
-    padding-top: 20px;
-    padding-left: 15px;
-    color: rgb(37, 0, 19);
+    margin-left: 15px;
+    padding: 10px 8px;
+    color: var(--text-primary) !important;
     font-weight: bold;
     font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
-    font-size: 15px;
-    justify-content: center;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    display: inline-flex;
     align-items: center;
-    align-content: center;
-    text-align: center;
-
+    transition: color 0.3s ease, transform 0.2s ease;
 }
 
-.nav_side a:hover {
-    color: rgb(253, 0, 84);
-    transition: all 1s ease;
+.nav_side a:hover,
+.nav_side a:focus {
+    color: var(--accent-hover) !important;
+    text-decoration: none;
+}
+
+/* Theme Toggle Button */
+.theme-toggle-btn {
+    background: var(--toggle-btn-bg);
+    border: 2px solid var(--toggle-btn-border);
+    color: var(--toggle-btn-color);
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 15px;
+    font-size: 16px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    outline: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.theme-toggle-btn:hover {
+    background-color: var(--accent-color);
+    color: #ffffff;
+    border-color: var(--accent-color);
+    transform: scale(1.1) rotate(15deg);
+    box-shadow: 0 0 14px var(--accent-color);
+}
+
+[data-theme="dark"] .theme-toggle-btn:hover {
+    background-color: #2e2e3e;
+    color: #ffd700;
+    border-color: #ffd700;
+    box-shadow: 0 0 14px rgba(255, 215, 0, 0.5);
 }
 
 /*-------------------------------------------FIRST CAROUSEL----------------------------------------*/
@@ -71,7 +201,6 @@
 
 .slide .slide_container .item {
     width: 100%;
-    ;
     box-shadow: none;
 }
 
@@ -85,6 +214,7 @@
     width: 100%;
     overflow: hidden;
     height: 530px;
+    object-fit: cover;
 }
 
 .slide_con {
@@ -138,6 +268,7 @@
     border: 4px solid white;
     border-radius: 10px;
     transition: 0.5s;
+    display: inline-block;
 }
 
 .slide_con .slide_content .slide_btn a:hover {
@@ -161,6 +292,11 @@
     float: left;
 }
 
+.side .left img {
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
+}
+
 .side .right {
     float: right;
     padding-left: 10%;
@@ -168,6 +304,8 @@
 
 .side .right h2 {
     font-size: 250%;
+    color: var(--heading-color);
+    transition: color 0.3s ease;
 }
 
 .side .right p {
@@ -175,6 +313,8 @@
     font-size: 140%;
     margin-left: 25%;
     margin-top: 8%;
+    color: var(--text-secondary);
+    transition: color 0.3s ease;
 }
 
 .side .right .side_btn {
@@ -187,18 +327,19 @@
     margin: 32%;
     padding: 10px 20px;
     font-weight: bold;
-    color: black;
+    color: var(--side-btn-color);
     font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
     text-align: center;
-    border: 4px solid black;
+    border: 4px solid var(--side-btn-border);
     border-radius: 10px;
     transition: 0.5s;
+    display: inline-block;
 }
 
 .side .right .side_btn a:hover {
-    background-color: black;
+    background-color: var(--accent-color);
     color: white;
-    border: none;
+    border-color: var(--accent-color);
     border-bottom: 4px solid rgb(255, 34, 144);
     transition: 0.5s;
 }
@@ -253,10 +394,11 @@
 
 .product h2 {
     font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
-    color: rgb(92, 0, 47);
+    color: var(--heading-color);
     font-size: 35px;
     text-align: center;
     padding: 20px;
+    transition: color 0.3s ease;
 }
 
 .product .cards-wrapper {
@@ -277,66 +419,78 @@
 }
 
 .product .product_container .item {
+    background-color: var(--bg-card);
     width: 25%;
     min-width: 270px;
     margin: 10px;
-    height: 10%;
-    padding: 10px;
-    padding-bottom: 15px;
+    padding: 15px;
+    padding-bottom: 20px;
     border-radius: 20px;
-    transition: 1s;
+    box-shadow: var(--card-shadow);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
 }
 
 .product .product_container .item:hover {
-    box-shadow: 0px 3px 65px 0px rgb(255, 189, 165);
-    transition: 1s;
+    box-shadow: var(--card-hover-shadow);
+    transform: translateY(-5px);
 }
 
 .product .product_container .item .item_img {
     width: 100%;
-    height: 20%;
+    height: 180px;
     overflow: hidden;
     border-radius: 12px;
 }
 
 .product .product_container .item .item_img img {
     width: 100%;
-    height: 20%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
 }
 
 .product .product_container .item .item_content {
     text-align: center;
+    padding-top: 10px;
 }
 
 .product .product_container .item .item_content h3 {
-    font-size: 15px;
+    font-size: 16px;
     font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
-    line-height: 15px;
+    line-height: 18px;
+    color: var(--text-primary);
+    font-weight: bold;
+    margin-top: 15px;
+    transition: color 0.3s ease;
 }
 
 .product .product_container .item .item_content p {
-    font-size: 15px;
-    line-height: 15px;
+    font-size: 14px;
+    line-height: 18px;
     font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
+    color: var(--text-secondary);
+    min-height: 40px;
+    transition: color 0.3s ease;
 }
 
 .product .product_container .item .item_content a {
     text-decoration: none;
-    padding: 5px 10px;
+    padding: 8px 16px;
     font-weight: bold;
     border-radius: 12px;
-    color: rgb(212, 0, 106);
+    color: var(--accent-color);
     font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
     text-align: center;
-    border: 3px solid rgb(212, 0, 106);
-    transition: 0.5s;
+    border: 2px solid var(--accent-color);
+    transition: 0.3s ease;
+    display: inline-block;
 }
 
 .product .product_container .item .item_content a:hover {
-    background-color: rgb(212, 0, 106);
+    background-color: var(--accent-color);
     color: white;
-    border: none;
-    transition: 0.5s;
+    box-shadow: 0 4px 15px var(--accent-color);
 }
 
 /* Arrows for mobile slider */
@@ -348,7 +502,10 @@
     font-size: 20px;
     cursor: pointer;
     display: none;
-    /* Hidden by default, JS shows it on mobile */
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+    box-shadow: var(--card-shadow);
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .arrow.left {
@@ -358,6 +515,7 @@
 .arrow.right {
     right: -10px;
 }
+
 @media screen and (min-width: 769px) {
     .product .product_container {
         overflow-x: hidden;
@@ -368,6 +526,7 @@
         min-width: 200px;
     }
 }
+
 /*--------------------------------------------KEY HIGHLIGHTS----------------------------------------*/
 .keypoint {
     padding: 20px;
@@ -375,9 +534,10 @@
 
 .keypoint h2 {
     font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
-    color: rgb(92, 0, 47);
+    color: var(--heading-color);
     font-size: 35px;
     text-align: center;
+    transition: color 0.3s ease;
 }
 
 .keypoint .key_container {
@@ -395,12 +555,15 @@
     list-style: none;
     margin: 15px;
     padding: 20px;
-    border-left: 2px solid rgb(161, 0, 83);
-    color: rgb(37, 0, 19);
+    background-color: var(--bg-card);
+    border-left: 4px solid var(--accent-border);
+    color: var(--text-primary);
     font-size: 17px;
     text-align: left;
     font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
-    box-shadow: 0px 3px 20px 0px rgba(0, 0, 0, 0.2);
+    box-shadow: var(--card-shadow);
+    border-radius: 0 10px 10px 0;
+    transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
 }
 
 .keypoint .key_container .key_img {
@@ -411,7 +574,8 @@
 
 .keypoint .key_container .key_img img {
     width: 100%;
-
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
 }
 
 /*--------------------------------------------TEAM----------------------------------------*/
@@ -421,9 +585,10 @@
 
 .team h2 {
     font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
-    color: rgb(92, 0, 47);
+    color: var(--heading-color);
     font-size: 35px;
     text-align: center;
+    transition: color 0.3s ease;
 }
 
 .team .team_container {
@@ -437,8 +602,11 @@
 
 .team .team_container .team_video video {
     width: 100%;
-    border: 8px solid rgb(161, 0, 83);
+    border: 8px solid var(--accent-border);
+    border-radius: 12px;
     outline: none;
+    box-shadow: var(--card-shadow);
+    transition: border-color 0.3s ease;
 }
 
 .team .team_container .team_content {
@@ -448,12 +616,15 @@
     margin-top: 4%;
     font-size: large;
     font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
+    color: var(--text-secondary);
+    transition: color 0.3s ease;
 }
 
 /*--------------------------------------------FEED----------------------------------------*/
 .feed {
     background-image: url("images/feed.jpg");
     background-size: cover;
+    background-position: center;
     padding: 50px;
     text-align: center;
     font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
@@ -461,194 +632,182 @@
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    position: relative;
+}
+
+.feed::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    pointer-events: none;
 }
 
 .feed h2 {
+    position: relative;
     font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
     color: white;
     font-size: 35px;
     text-align: center;
     padding: 10px;
+    z-index: 1;
 }
 
 .feed .feed_form {
+    position: relative;
+    z-index: 1;
     text-align: center;
-    background: rgba(255, 255, 255, 0.95);
+    background: var(--feed-form-bg);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
     padding: 40px;
     max-width: 450px;
     width: 100%;
     border-radius: 15px;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
 .feed .feed_form form {
-    padding: 20px;
+    padding: 10px;
 }
 
-.feed .feed_form form input {
-    width: 60%;
-    margin: 10px;
-    padding: 8px;
-    outline: none;
-    border: 1px solid #ccc;
-    border-radius: 8px;
-    /* transition: border 0.3s ease; */
-}
-
+.feed .feed_form form input,
 .feed .feed_form form textarea {
-    width: 60%;
-    margin: 10px;
-    padding: 8px;
+    width: 80%;
+    margin: 10px auto;
+    display: block;
+    padding: 10px 14px;
     outline: none;
-    border: 1px solid #ccc;
+    background-color: var(--input-bg);
+    color: var(--input-text);
+    border: 1px solid var(--input-border);
     border-radius: 8px;
-    transition: border 0.3s ease;
+    font-family: inherit;
+    font-size: 14px;
+    transition: border-color 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feed .feed_form form input::placeholder,
+.feed .feed_form form textarea::placeholder {
+    color: var(--text-muted);
 }
 
 .feed .feed_form form input:focus,
 .feed .feed_form form textarea:focus {
-    border-color: #cc005f;
+    border-color: var(--accent-color);
+    box-shadow: 0 0 8px rgba(212, 0, 106, 0.3);
     outline: none;
 }
 
 .feed .feed_form form button {
-    padding: 12px;
-    background-color: #cc005f;
+    padding: 12px 30px;
+    background-color: var(--accent-color);
     color: #fff;
     border: none;
     border-radius: 10px;
     font-size: 16px;
+    font-weight: bold;
     cursor: pointer;
-    transition: background-color 0.3s ease;
+    margin-top: 10px;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
 }
 
 .feed .feed_form form button:hover {
-    background-color: #a8004d;
+    background-color: var(--accent-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px var(--accent-color);
 }
 
 /*--------------------------------------------FOOTER----------------------------------------*/
 footer {
-    background-color: black;
+    background-color: var(--footer-bg);
     padding: 50px;
+    transition: background-color 0.3s ease;
 }
 
-footer .pages {
-    text-align: center;
-}
-
-footer .pages h3 {
-    color: rgb(255, 226, 243);
-    font-size: 20px;
-    font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
-    padding: 5px;
-    font-weight: bold;
-}
-
-footer .pages a {
-    text-decoration: none;
-    margin: 10px;
-    color: rgba(255, 226, 243, 0.808);
-    font-size: 15px;
-    font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
-}
-
-footer .pages a:hover {
-    color: white;
-}
-
-footer .doc {
-    text-align: center;
-}
-
-footer .doc h3 {
-    color: rgb(255, 226, 243);
-    font-size: 20px;
-    font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
-    padding: 5px;
-    font-weight: bold;
-}
-
-footer .doc a {
-    text-decoration: none;
-    margin: 10px;
-    color: rgba(255, 226, 243, 0.808);
-    font-size: 15px;
-    font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
-}
-
-footer .doc a:hover {
-    color: white;
-}
-
-footer .social {
-    text-align: center;
-}
-
-footer .social h3 {
-    color: rgb(255, 226, 243);
-    font-size: 20px;
-    font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
-    padding: 5px;
-    font-weight: bold;
-}
-
+footer .pages,
+footer .doc,
+footer .social,
 footer .contact {
     text-align: center;
 }
 
+footer .pages h3,
+footer .doc h3,
+footer .social h3,
 footer .contact h3 {
-    color: rgb(255, 226, 243);
+    color: var(--footer-heading);
     font-size: 20px;
     font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
     padding: 5px;
     font-weight: bold;
+    transition: color 0.3s ease;
 }
 
-footer .social a {
-    font-size: 30px;
+footer .pages a,
+footer .doc a {
     text-decoration: none;
-    ;
-    color: rgba(247, 193, 224, 0.904);
     margin: 10px;
+    color: var(--footer-link);
+    font-size: 15px;
+    font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
+    transition: color 0.3s ease;
 }
 
-footer .social a:hover {
+footer .pages a:hover,
+footer .doc a:hover {
     color: white;
+    text-decoration: underline;
 }
 
+footer .social a,
 footer .contact a {
-    font-size: 30px;
+    font-size: 28px;
     text-decoration: none;
-    ;
-    color: rgba(247, 193, 224, 0.904);
+    color: var(--footer-social);
     margin: 10px;
+    display: inline-block;
+    transition: color 0.3s ease, transform 0.2s ease;
 }
 
+footer .social a:hover,
 footer .contact a:hover {
     color: white;
+    transform: scale(1.15);
 }
 
 footer p {
-    color: rgba(247, 178, 217, 0.726);
+    color: var(--footer-copy);
+    text-align: center;
+    transition: color 0.3s ease;
 }
 
 /*--------------------------------------------ABOUT US---------------------------------------*/
 .about_us {
     padding: 100px;
+    color: var(--text-primary);
 }
 
 .about_us h2 {
     font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
-    color: rgb(92, 0, 47);
+    color: var(--heading-color);
     font-size: 33px;
     text-align: center;
+    transition: color 0.3s ease;
 }
 
 .about_us h5 {
     font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
-    color: rgb(92, 0, 47);
-    font-size: 15px;
+    color: var(--accent-color);
+    font-size: 16px;
     text-align: center;
+    font-weight: bold;
+    transition: color 0.3s ease;
 }
 
 .about_us p {
@@ -657,23 +816,30 @@ footer p {
     font-size: 15px;
     font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
     line-height: 25px;
+    color: var(--text-secondary);
+    transition: color 0.3s ease;
 }
 
 /*--------------------------------------------CONTACT---------------------------------------*/
 .contact_container {
     padding: 100px;
-    ;
+    color: var(--text-primary);
 }
 
 .contact_container h2 {
     font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
-    color: rgb(92, 0, 47);
+    color: var(--heading-color);
     font-size: 33px;
     text-align: center;
+    transition: color 0.3s ease;
 }
 
 .contact_container .g_map {
-    border: 10px solid rgb(92, 0, 47);
+    border: 8px solid var(--accent-border);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--card-shadow);
+    transition: border-color 0.3s ease;
 }
 
 .contact_container .contact_content {
@@ -685,6 +851,65 @@ footer p {
     font-size: 15px;
     font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
     line-height: 25px;
+    color: var(--text-secondary);
+    transition: color 0.3s ease;
 }
 
-/*--------------------------------------------CATERING---------------------------------------*/
+.contact_container .contact_content p b {
+    color: var(--text-primary);
+    transition: color 0.3s ease;
+}
+
+/*--------------------------------------------RESPONSIVE ADJUSTMENTS---------------------------------------*/
+@media (max-width: 900px) {
+    .nav {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .logo {
+        width: 30%;
+    }
+
+    .nav_side {
+        width: 70%;
+    }
+
+    .nav_side a {
+        margin-left: 8px;
+        margin-right: 4px;
+        font-size: 12px;
+        padding: 5px;
+    }
+
+    .theme-toggle-btn {
+        width: 34px;
+        height: 34px;
+        margin-left: 8px;
+        font-size: 14px;
+    }
+
+    .main .main_content h2 {
+        width: 80%;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 30px;
+    }
+
+    .keypoint .key_container,
+    .team .team_container,
+    .side {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .keypoint .key_container .key_img,
+    .keypoint .key_container .key_content,
+    .team .team_container .team_video,
+    .team .team_container .team_content,
+    .side .right p {
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
