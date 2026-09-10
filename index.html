@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
     <title>Culinary King</title>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
@@ -13,19 +12,34 @@
 
     <!-- Optional theme -->
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap-theme.min.css" integrity="sha384-6pzBo3FDv/PJ8r2KRkGHifhEocL+1X2rVCTTkUfGk7/0pbek5mMa1upzvWbrUbOZ" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
 
+    <!-- Prevent Flash of Unstyled Theme -->
+    <script>
+        (function () {
+            const savedTheme = localStorage.getItem('culinary_theme');
+            if (savedTheme === 'dark' || (!savedTheme && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            } else {
+                document.documentElement.setAttribute('data-theme', 'light');
+            }
+        })();
+    </script>
 </head>
 <body>
     <!-- ----------------------------------------NAVBAR----------------------------------------------------->
     <nav class="nav nav_top">
         <div class="logo">
-            <a href="index.html"><img src="images/logo.png" width="250"></a>
+            <a href="index.html"><img src="images/logo.png" width="250" alt="Culinary King Logo"></a>
         </div>
         <div class="nav_side">
             <a href="about.html">ABOUT US</a>
             <a href="summer.html">SUMMER SALE</a>
             <a href="catering.html">CATERING</a>
             <a href="contact.html">CONTACT</a>
+            <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark/light mode" title="Toggle Theme">
+                <i class="fa fa-moon-o" id="theme-icon"></i>
+            </button>
         </div>
     </nav>
     <!-- ----------------------------------------FIRST CAROUSEL----------------------------------------------------->
@@ -99,7 +113,7 @@
     <!-- --------------------------------------------SIDE----------------------------------------------------------->
     <div class="side">
         <div class="left">
-            <img src="images/side.jpg">
+            <img src="images/side.jpg" alt="Try something new">
         </div>
         <div class="right">
             <h2>TRY SOMETHING NEW!</h2>
@@ -127,7 +141,7 @@
 
             <div class="item">
                 <div class="item_img">
-                    <img src="images/char.jpg">
+                    <img src="images/char.jpg" alt="The Charcuterie Collection">
                 </div>
                 <div class="item_content">
                     <h3>THE CHARCUTERIE COLLECTION</h3>
@@ -139,7 +153,7 @@
 
             <div class="item">
                 <div class="item_img">
-                    <img src="images/bacon.jpg">
+                    <img src="images/bacon.jpg" alt="Soft Pretzel Pairing Club">
                 </div>
                 <div class="item_content">
                     <h3>SOFT PRETZEL PAIRING CLUB</h3>
@@ -151,7 +165,7 @@
 
             <div class="item">
                 <div class="item_img">
-                    <img src="images/hot.jpg">
+                    <img src="images/hot.jpg" alt="Hot Sauce Gift Box">
                 </div>
                 <div class="item_content">
                     <h3>HOT SAUCE GIFT BOX</h3>
@@ -163,7 +177,7 @@
 
             <div class="item">
                 <div class="item_img">
-                    <img src="images/cake.jpg">
+                    <img src="images/cake.jpg" alt="Appetizing Cakes">
                 </div>
                 <div class="item_content">
                     <h3>APPETIZING CAKES</h3>
@@ -180,7 +194,7 @@
         <h2>CHOOSE FROM</h2><br><br><br>
         <div class="key_container">
             <div class="key_img">
-                <img src="images/back22.jpg">
+                <img src="images/back22.jpg" alt="Choose from categories">
             </div>
             <div class="key_content">
                 <li>Cakes</li>
@@ -211,12 +225,12 @@
     <!-- --------------------------------------------FEED--------------------------------------------------------->
     <div class="feed">
         <h2>WRITE A REVIEW</h2>
-        <div class="feed_form" method="post">
+        <div class="feed_form">
         <form name="submit-googlesheet">
-            <input type="text" name="Name" placeholder="Name"><br>
-            <input type="email" name="Email" placeholder="Email ID"><br>
+            <input type="text" name="Name" placeholder="Name" required><br>
+            <input type="email" name="Email" placeholder="Email ID" required><br>
             <input type="text" name="Number" placeholder="Contact Number"><br>
-            <textarea rows="5" cols="7" name="Review" placeholder="Write your review"></textarea><br>
+            <textarea rows="5" cols="7" name="Review" placeholder="Write your review" required></textarea><br>
             <button type="submit">Submit</button>
         </form>
         </div>
@@ -224,7 +238,7 @@
     <!-- --------------------------------------------FOOTER-------------------------------------------------------->
     <footer>
         <div class="footer_logo">
-            <a href="index.html"><img src="images/logo.png" width="250"></a>
+            <a href="index.html"><img src="images/logo.png" width="250" alt="Culinary King Logo"></a>
         </div>
         <div class="pages">  
             <h3>Customer Care</h3>
@@ -270,7 +284,7 @@
                 .then(response => alert("Thanks you for your valuable feedback!"))
                 .catch(error => console.error('Error!', error.message))
             })
-          
 </script>
+<script src="theme.js"></script>
 </body>
 </html>
