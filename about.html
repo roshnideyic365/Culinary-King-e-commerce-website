@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Culinary King | About Us</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
@@ -12,9 +12,14 @@
     <!-- ----------------------------------------NAVBAR----------------------------------------------------->
     <nav class="nav nav_top">
         <div class="logo">
-            <a href="index.html"><img src="images/logo.png" width="250"></a>
+            <a href="index.html"><img src="images/logo.png" alt="Culinary King Logo"></a>
         </div>
-        <div class="nav_side">
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="nav_side" id="nav_side">
             <a href="about.html">ABOUT US</a>
             <a href="summer.html">SUMMER SALE</a>
             <a href="catering.html">CATERING</a>
@@ -51,19 +56,20 @@
     <!-- --------------------------------------------FOOTER-------------------------------------------------------->
     <footer>
         <div class="footer_logo">
-            <a href="index.html"><img src="images/logo.png" width="250"></a>
+            <a href="index.html"><img src="images/logo.png" alt="Culinary King Logo"></a>
         </div>
+        <div class="footer_inner">
         <div class="pages">  
             <h3>Customer Care</h3>
-            <a href="about.html">About Us</a>|
-            <a href="summer.html">Summer Sale</a>|
-            <a href="catering.html">Catering</a>|
+            <a href="about.html">About Us</a>
+            <a href="summer.html">Summer Sale</a>
+            <a href="catering.html">Catering</a>
             <a href="contact.html">Contact</a>
         </div>
         <div class="doc">
             <h3>Documents</h3>
-            <a href="#">Privacy Policy</a>|
-            <a href="#">Terms of Use</a>|
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Use</a>
             <a href="#">Refund Policy</a>
         </div>
         <div class="social">
@@ -78,6 +84,7 @@
             <a href="https://api.WhatsApp.com/send?phone=+910000000000" target="_blank"><i class="fa fa-whatsapp" aria-hidden="true"></i></a>
             <a href="tel: +910000000000"><i class="fa fa-phone" aria-hidden="true"></i></a>
             <a href="mailto: roshnideyic365@gmail.com"><i class="fa fa-envelope-o" aria-hidden="true"></i></a>
+        </div>
         </div>
         <hr>
         <p>Copyright &copy; 2021 Culinary King. All rights reserved.</p>
@@ -94,6 +101,20 @@
                 .catch(error => console.error('Error!', error.message))
             })
           
+</script>
+<script>
+    const hamburger = document.getElementById('hamburger');
+    const navSide = document.getElementById('nav_side');
+    hamburger.addEventListener('click', () => {
+        hamburger.classList.toggle('active');
+        navSide.classList.toggle('open');
+    });
+    navSide.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            navSide.classList.remove('open');
+        });
+    });
 </script>
 </body>
 </html>
