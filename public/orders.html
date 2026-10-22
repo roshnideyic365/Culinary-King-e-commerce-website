@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Culinary King | My Orders & Purchase History</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="orders-page-body">
+    <!-- ----------------------------------------NAVBAR----------------------------------------------------->
+    <nav class="nav nav_top">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html"><img src="images/logo.png" alt="Culinary King Logo"></a>
+            </div>
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav_side">
+                <a href="index.html">HOME</a>
+                <a href="about.html">ABOUT US</a>
+                <a href="summer.html">SUMMER SALE</a>
+                <a href="catering.html">CATERING</a>
+                <a href="contact.html">CONTACT</a>
+                <a href="cart.html" class="nav-cart-btn">
+                    <i class="fa fa-shopping-cart"></i> CART (<span data-cart-count>0</span>)
+                </a>
+                <div class="auth-wrapper" data-auth-container>
+                    <a href="login.html" class="auth-link" data-auth-link>LOG IN</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ----------------------------------------ORDERS MAIN------------------------------------------------>
+    <main class="orders-layout-container">
+        <!-- Success banner when newly placed -->
+        <div id="order-success-banner" class="order-celebration-banner" hidden>
+            <div class="banner-icon"><i class="fa fa-check-circle"></i></div>
+            <div class="banner-text">
+                <h2>Thank You! Your Gourmet Order Has Been Placed!</h2>
+                <p>Order Reference: <strong id="placed-order-num">CK-XXXX</strong>. A confirmation has been recorded and our team is preparing your artisanal items.</p>
+            </div>
+        </div>
+
+        <div class="orders-header-section">
+            <div class="header-titles">
+                <h1><i class="fa fa-history"></i> My Order History</h1>
+                <p>Track your past gourmet purchases, delivery details, and item receipts.</p>
+            </div>
+            <a href="summer.html" class="btn-shop-more"><i class="fa fa-shopping-bag"></i> Browse More Delights</a>
+        </div>
+
+        <!-- Empty state -->
+        <div class="orders-empty-state" id="orders-empty" hidden>
+            <div class="empty-icon-wrap">
+                <i class="fa fa-folder-open-o"></i>
+            </div>
+            <h2>No orders found yet</h2>
+            <p>You haven't placed any culinary orders yet. Explore our handcrafted cheeses and specialty snacks!</p>
+            <a href="summer.html" class="btn-primary"><i class="fa fa-cutlery"></i> Explore Catalog</a>
+        </div>
+
+        <!-- Orders container -->
+        <div class="orders-list-container" id="orders-list">
+            <div class="loading-state" id="orders-loading">
+                <i class="fa fa-spinner fa-spin fa-2x"></i>
+                <p>Loading your orders...</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- --------------------------------------------FOOTER-------------------------------------------------------->
+    <footer>
+        <div class="footer_logo">
+            <a href="index.html"><img src="images/logo.png" alt="Culinary King Logo" width="220"></a>
+        </div>
+        <div class="pages">  
+            <h3>Customer Care</h3>
+            <a href="about.html">About Us</a>|
+            <a href="summer.html">Summer Sale</a>|
+            <a href="catering.html">Catering</a>|
+            <a href="contact.html">Contact</a>|
+            <a href="orders.html">My Orders</a>
+        </div>
+        <div class="doc">
+            <h3>Documents</h3>
+            <a href="legal.html#privacy">Privacy Policy</a>|
+            <a href="legal.html#terms">Terms of Use</a>|
+            <a href="legal.html#refund">Refund Policy</a>
+        </div>
+        <div class="social">
+            <h3>Follow Us</h3>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener"><i class="fa fa-facebook"></i></a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener"><i class="fa fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener"><i class="fa fa-instagram"></i></a>
+            <a href="https://twitter.com/" target="_blank" rel="noopener"><i class="fa fa-twitter"></i></a>
+        </div>
+        <hr>
+        <p>Copyright &copy; 2026 Culinary King. All rights reserved.</p>
+    </footer>
+
+    <script src="js/auth.js"></script>
+    <script src="js/orders.js"></script>
+</body>
+</html>

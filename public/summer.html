@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Culinary King | Summer Sale & Gourmet Specials</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ----------------------------------------NAVBAR----------------------------------------------------->
+    <nav class="nav nav_top">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html"><img src="images/logo.png" alt="Culinary King Logo"></a>
+            </div>
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav_side">
+                <a href="index.html">HOME</a>
+                <a href="about.html">ABOUT US</a>
+                <a href="summer.html" class="active">SUMMER SALE</a>
+                <a href="catering.html">CATERING</a>
+                <a href="contact.html">CONTACT</a>
+                <a href="cart.html" class="nav-cart-btn">
+                    <i class="fa fa-shopping-cart"></i> CART (<span data-cart-count>0</span>)
+                </a>
+                <div class="auth-wrapper" data-auth-container>
+                    <a href="login.html" class="auth-link" data-auth-link>LOG IN</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ----------------------------------------SUMMER HERO------------------------------------------------>
+    <div class="hero-wrapper" style="margin-top: 70px;">
+        <div class="hero-promo-banner" style="background: linear-gradient(135deg, #3e0b23 0%, #70103b 100%);">
+            <div class="hero-promo-content">
+                <span class="hero-promo-badge"><i class="fa fa-sun-o"></i> SUMMER SAVINGS EVENT</span>
+                <h1>Up to 30% Off Artisanal Delicacies</h1>
+                <p>Limited-time discounts on our most coveted charcuterie boards, gourmet pairings, and party sets.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ----------------------------------------SIDE FEATURE----------------------------------------------->
+    <section class="side">
+        <div class="left">
+            <img src="images/side.jpg" alt="Summer Gourmet Treats">
+        </div>
+        <div class="right">
+            <h2>Seasonal Pairings & Curated Finds</h2>
+            <p>
+                Discover the season's boldest flavors. Small-batch artisan preserves, hot sauces, aged salumi, and hand-selected cheeses chosen by our mongers to elevate your summer picnics and dinner parties.
+            </p>
+            <div class="side_btn">
+                <a href="#sale-products"><i class="fa fa-shopping-bag"></i> SHOP SALE ITEMS</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ----------------------------------------PRODUCTS LIST---------------------------------------------->
+    <section class="product" id="sale-products">
+        <h2>Summer Sale Best Sellers</h2>
+        <div class="product_container" data-product-list>
+            <!-- Dynamically populated by site.js from /api/products -->
+            <div class="item product-card">
+                <div class="item_img">
+                    <img src="images/char.jpg" alt="The Charcuterie Collection">
+                    <span class="sale-badge">SALE</span>
+                </div>
+                <div class="item_content">
+                    <div class="product-category-tag">Cured Meats</div>
+                    <h3>THE CHARCUTERIE COLLECTION</h3>
+                    <p>A carefully selected collection for charcuterie lovers.</p>
+                    <div class="price-container">
+                        <span class="current-price">₹1,499</span>
+                        <span class="original-price">₹1,899</span>
+                    </div>
+                    <button type="button" class="add-to-cart" data-add-to-cart="charcuterie-collection" data-product-name="The Charcuterie Collection">
+                        <i class="fa fa-shopping-basket"></i> ADD TO CART
+                    </button>
+                </div>
+            </div>
+
+            <div class="item product-card">
+                <div class="item_img">
+                    <img src="images/bacon.jpg" alt="Soft Pretzel Pairing Club">
+                </div>
+                <div class="item_content">
+                    <div class="product-category-tag">Specialty Foods</div>
+                    <h3>SOFT PRETZEL PAIRING CLUB</h3>
+                    <p>The ultimate Philly pretzel experience, delivered monthly.</p>
+                    <div class="price-container">
+                        <span class="current-price">₹899</span>
+                    </div>
+                    <button type="button" class="add-to-cart" data-add-to-cart="pretzel-pairing-club" data-product-name="Soft Pretzel Pairing Club">
+                        <i class="fa fa-shopping-basket"></i> ADD TO CART
+                    </button>
+                </div>
+            </div>
+
+            <div class="item product-card">
+                <div class="item_img">
+                    <img src="images/hot.jpg" alt="Hot Sauce Gift Box">
+                </div>
+                <div class="item_content">
+                    <div class="product-category-tag">Specialty Foods</div>
+                    <h3>HOT SAUCE GIFT BOX</h3>
+                    <p>A fiery, flavor-filled quintet for adventurous heat lovers.</p>
+                    <div class="price-container">
+                        <span class="current-price">₹699</span>
+                    </div>
+                    <button type="button" class="add-to-cart" data-add-to-cart="hot-sauce-gift-box" data-product-name="Hot Sauce Gift Box">
+                        <i class="fa fa-shopping-basket"></i> ADD TO CART
+                    </button>
+                </div>
+            </div>
+
+            <div class="item product-card">
+                <div class="item_img">
+                    <img src="images/cake.jpg" alt="Appetizing Cakes">
+                </div>
+                <div class="item_content">
+                    <div class="product-category-tag">Cakes</div>
+                    <h3>APPETIZING CAKES</h3>
+                    <p>Delicious cakes made for celebrations and sweet cravings.</p>
+                    <div class="price-container">
+                        <span class="current-price">₹999</span>
+                    </div>
+                    <button type="button" class="add-to-cart" data-add-to-cart="appetizing-cakes" data-product-name="Appetizing Cakes">
+                        <i class="fa fa-shopping-basket"></i> ADD TO CART
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ----------------------------------------FEEDBACK / REVIEWS----------------------------------------->
+    <section class="feed">
+        <h2>Write a Review</h2>
+        <div class="feed_form">
+            <form id="summer-review-form">
+                <input type="text" name="Name" placeholder="Your Name" required><br>
+                <input type="email" name="Email" placeholder="Your Email Address" required><br>
+                <input type="text" name="Number" placeholder="Contact Number (Optional)"><br>
+                <textarea rows="4" name="Review" placeholder="Tell us what you loved about our summer specials..." required></textarea><br>
+                <button type="submit">Submit Feedback</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- --------------------------------------------FOOTER-------------------------------------------------------->
+    <footer>
+        <div class="footer_logo">
+            <a href="index.html"><img src="images/logo.png" alt="Culinary King Logo" width="220"></a>
+        </div>
+        <div class="pages">  
+            <h3>Customer Care</h3>
+            <a href="about.html">About Us</a>|
+            <a href="summer.html">Summer Sale</a>|
+            <a href="catering.html">Catering</a>|
+            <a href="contact.html">Contact</a>|
+            <a href="orders.html">My Orders</a>
+        </div>
+        <div class="doc">
+            <h3>Documents</h3>
+            <a href="legal.html#privacy">Privacy Policy</a>|
+            <a href="legal.html#terms">Terms of Use</a>|
+            <a href="legal.html#refund">Refund Policy</a>
+        </div>
+        <div class="social">
+            <h3>Follow Us</h3>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener"><i class="fa fa-facebook"></i></a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener"><i class="fa fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener"><i class="fa fa-instagram"></i></a>
+            <a href="https://twitter.com/" target="_blank" rel="noopener"><i class="fa fa-twitter"></i></a>
+        </div>
+        <hr>
+        <p>Copyright &copy; 2026 Culinary King. All rights reserved.</p>
+    </footer>
+
+    <script src="js/auth.js"></script>
+    <script src="js/site.js"></script>
+</body>
+</html>

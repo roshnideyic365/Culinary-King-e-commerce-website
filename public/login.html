@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Culinary King | Log In</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+    <!-- Top Navigation Bar -->
+    <header class="auth-top-bar">
+        <a class="auth-brand-link" href="index.html">
+            <img src="images/logo.png" alt="Culinary King">
+        </a>
+        <a href="index.html" class="auth-back-btn">
+            <i class="fa fa-arrow-left"></i> Back to Store
+        </a>
+    </header>
+
+    <!-- Main Authentication Container -->
+    <main class="auth-container-wrapper">
+        <div class="auth-card-split">
+            <!-- Left Gourmet Showcase Visual Pane -->
+            <section class="auth-visual-pane login-visual">
+                <div class="auth-visual-overlay-decor"></div>
+                
+                <div class="auth-visual-header">
+                    <span class="auth-gold-badge">
+                        <i class="fa fa-cutlery"></i> Artisanal Purveyors
+                    </span>
+                    <h2>Epicurean Delights, Delivered to Your Table.</h2>
+                    <p>Access your gourmet account to manage orders, reorder curated charcuterie selections, and unlock exclusive tasting club privileges.</p>
+                    
+                    <div class="auth-perks-list">
+                        <div class="auth-perk-item">
+                            <div class="auth-perk-icon"><i class="fa fa-star"></i></div>
+                            <div class="auth-perk-text">
+                                <strong>Curated Artisanal Goods</strong>
+                                <span>Rare cheeses, cured meats, and specialty sauces.</span>
+                            </div>
+                        </div>
+                        <div class="auth-perk-item">
+                            <div class="auth-perk-icon"><i class="fa fa-truck"></i></div>
+                            <div class="auth-perk-text">
+                                <strong>Chilled Express Delivery</strong>
+                                <span>Temperature-controlled packaging arrives perfectly fresh.</span>
+                            </div>
+                        </div>
+                        <div class="auth-perk-item">
+                            <div class="auth-perk-icon"><i class="fa fa-shield"></i></div>
+                            <div class="auth-perk-text">
+                                <strong>100% Quality Guaranteed</strong>
+                                <span>Purveyor-backed freshness in every gourmet box.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Customer Endorsement Quote -->
+                <div class="auth-quote-card">
+                    <div class="auth-quote-stars">★★★★★</div>
+                    <p class="auth-quote-text">"The charcuterie collection and gourmet pairings exceeded all expectations. Culinary King is our go-to for every gathering."</p>
+                    <div class="auth-quote-author">
+                        <div class="auth-quote-avatar">ER</div>
+                        <div class="auth-quote-info">
+                            <strong>Elena Rostova</strong>
+                            <span>Verified Gourmet Club Member</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Right Interactive Form Pane -->
+            <section class="auth-form-pane">
+                <div class="auth-form-header">
+                    <span class="auth-badge-tiny"><i class="fa fa-lock"></i> Secure Member Sign In</span>
+                    <h1>Welcome back</h1>
+                    <p>Log in to manage your Culinary King account.</p>
+                </div>
+
+                <!-- Quick Admin Demo Fill Chip -->
+                <div class="demo-credential-chip" id="demo-admin-btn" role="button" tabindex="0" title="Click to auto-fill default admin credentials">
+                    <div class="demo-chip-left">
+                        <span class="demo-chip-badge"><i class="fa fa-bolt"></i> Demo</span>
+                        <div class="demo-chip-text">
+                            <strong>Auto-fill Admin Account</strong> (admin@culinaryking.com)
+                        </div>
+                    </div>
+                    <i class="fa fa-arrow-right demo-chip-arrow"></i>
+                </div>
+
+                <form id="login-form" novalidate>
+                    <div class="auth-field-group">
+                        <label class="auth-field-label" for="login-email">Email address</label>
+                        <div class="auth-input-container">
+                            <i class="fa fa-envelope auth-input-icon"></i>
+                            <input id="login-email" class="auth-input" name="email" type="email" autocomplete="email" placeholder="name@example.com" required>
+                        </div>
+                    </div>
+
+                    <div class="auth-field-group">
+                        <div class="auth-field-label">
+                            <label for="login-password">Password</label>
+                            <a href="#" class="auth-forgot-link" onclick="alert('Password reset link has been dispatched to your email address.'); return false;">Forgot?</a>
+                        </div>
+                        <div class="auth-input-container">
+                            <i class="fa fa-lock auth-input-icon"></i>
+                            <input id="login-password" class="auth-input has-toggle" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+                            <button type="button" class="auth-toggle-pwd" data-toggle-pwd="login-password" aria-label="Toggle password visibility">
+                                <i class="fa fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="auth-helper-row">
+                        <label class="auth-checkbox-label">
+                            <input type="checkbox" name="remember" checked>
+                            <span>Remember my login</span>
+                        </label>
+                        <span style="font-size: 12px; color: #94a3b8;"><i class="fa fa-check-circle text-success"></i> Instant Access</span>
+                    </div>
+
+                    <p class="auth-message" id="login-message" role="alert"></p>
+
+                    <button type="submit" class="auth-submit-btn" id="login-submit-btn">
+                        <span>Log In</span>
+                        <i class="fa fa-arrow-right"></i>
+                    </button>
+                </form>
+
+                <div class="auth-divider">
+                    <span>EXPLORE GOURMET</span>
+                </div>
+
+                <p class="auth-switch">New to Culinary King? <a href="signup.html">Create an account</a></p>
+
+                <div class="auth-trust-footer">
+                    <span class="auth-trust-pill"><i class="fa fa-lock"></i> 256-Bit SSL</span>
+                    <span class="auth-trust-pill"><i class="fa fa-shield"></i> Encrypted Vault</span>
+                    <span class="auth-trust-pill"><i class="fa fa-check-circle"></i> Pure Gourmet Purveyor</span>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="js/auth-pages.js"></script>
+</body>
+</html>

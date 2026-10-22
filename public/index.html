@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Culinary King | Gourmet Foods, Artisanal Cheese & Cured Meats</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Bootstrap CSS for Carousel -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css" integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ----------------------------------------NAVBAR----------------------------------------------------->
+    <nav class="nav nav_top">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html"><img src="images/logo.png" alt="Culinary King Logo"></a>
+            </div>
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav_side">
+                <a href="index.html" class="active">HOME</a>
+                <a href="about.html">ABOUT US</a>
+                <a href="summer.html">SUMMER SALE</a>
+                <a href="catering.html">CATERING</a>
+                <a href="contact.html">CONTACT</a>
+                <a href="cart.html" class="nav-cart-btn">
+                    <i class="fa fa-shopping-cart"></i> CART (<span data-cart-count>0</span>)
+                </a>
+                <div class="auth-wrapper" data-auth-container>
+                    <a href="login.html" class="auth-link" data-auth-link>LOG IN</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ----------------------------------------HERO / CAROUSEL-------------------------------------------->
+    <div class="hero-wrapper">
+        <div class="slide_container">
+            <div id="carousel-example-generic" class="carousel slide" data-ride="carousel" data-interval="4000">
+                <!-- Indicators -->
+                <ol class="carousel-indicators">
+                    <li data-target="#carousel-example-generic" data-slide-to="0" class="active"></li>
+                    <li data-target="#carousel-example-generic" data-slide-to="1"></li>
+                    <li data-target="#carousel-example-generic" data-slide-to="2"></li>
+                    <li data-target="#carousel-example-generic" data-slide-to="3"></li>
+                    <li data-target="#carousel-example-generic" data-slide-to="4"></li>
+                </ol>
+              
+                <!-- Wrapper for slides -->
+                <div class="carousel-inner" role="listbox">
+                    <div class="item active">
+                        <img src="images/pic1.jpg" alt="Artisanal Charcuterie Spread">
+                    </div>
+                    <div class="item">
+                        <img src="images/pic3.jpg" alt="Gourmet Cheeses and Pairings">
+                    </div>
+                    <div class="item">
+                        <img src="images/pic4.jpg" alt="Philly Pretzel Delicacies">
+                    </div>
+                    <div class="item">
+                        <img src="images/pic6.jpg" alt="Gourmet Gift Baskets">
+                    </div>
+                    <div class="item">
+                        <img src="images/pic7.jpg" alt="Sweet Artisanal Cakes">
+                    </div>
+                </div>
+              
+                <!-- Controls -->
+                <a class="left carousel-control" href="#carousel-example-generic" role="button" data-slide="prev">
+                    <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
+                    <span class="sr-only">Previous</span>
+                </a>
+                <a class="right carousel-control" href="#carousel-example-generic" role="button" data-slide="next">
+                    <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
+                    <span class="sr-only">Next</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-promo-banner">
+            <div class="hero-promo-content">
+                <span class="hero-promo-badge"><i class="fa fa-truck"></i> FREE SHIPPING ON ORDERS OVER ₹999</span>
+                <h1>Exquisite Flavors, Delivered to Your Door</h1>
+                <p>Curated artisanal cheeses, traditionally cured meats, and gourmet specialty gifts crafted with passion since 1989.</p>
+                <a href="summer.html" class="hero-cta-btn"><i class="fa fa-shopping-basket"></i> EXPLORE SUMMER COLLECTION</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ----------------------------------------TRUST PERKS------------------------------------------------>
+    <section class="trust-perks-bar">
+        <div class="trust-perks-container">
+            <div class="perk-box">
+                <div class="perk-icon-wrap"><i class="fa fa-truck"></i></div>
+                <div class="perk-text">
+                    <h4>Free Express Shipping</h4>
+                    <p>On all culinary orders over ₹999</p>
+                </div>
+            </div>
+            <div class="perk-box">
+                <div class="perk-icon-wrap"><i class="fa fa-snowflake-o"></i></div>
+                <div class="perk-text">
+                    <h4>Cold-Chain Freshness</h4>
+                    <p>Temperature-controlled delivery</p>
+                </div>
+            </div>
+            <div class="perk-box">
+                <div class="perk-icon-wrap"><i class="fa fa-certificate"></i></div>
+                <div class="perk-text">
+                    <h4>Master Cheesemongers</h4>
+                    <p>100% authentic curated foods</p>
+                </div>
+            </div>
+            <div class="perk-box">
+                <div class="perk-icon-wrap"><i class="fa fa-shield"></i></div>
+                <div class="perk-text">
+                    <h4>Secure Checkout</h4>
+                    <p>Encrypted transactions & payments</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ----------------------------------------CATEGORY SPOTLIGHT----------------------------------------->
+    <section class="category-spotlight">
+        <div class="section-headline">
+            <h2>Explore Gourmet Categories</h2>
+            <p>From award-winning cheeses to small-batch specialties, find your next culinary obsession.</p>
+        </div>
+        <div class="categories-grid">
+            <a href="summer.html" class="category-card">
+                <div class="category-card-icon">🧀</div>
+                <h3>Artisan Cheese</h3>
+                <p>Cave-aged, farmstead, and European imports.</p>
+            </a>
+            <a href="summer.html" class="category-card">
+                <div class="category-card-icon">🥓</div>
+                <h3>Cured Meats</h3>
+                <p>Prosciutto, salumi, and handcrafted charcuterie.</p>
+            </a>
+            <a href="summer.html" class="category-card">
+                <div class="category-card-icon">🎁</div>
+                <h3>Gift Boxes</h3>
+                <p>Hand-packed luxury pairings for every occasion.</p>
+            </a>
+            <a href="summer.html" class="category-card">
+                <div class="category-card-icon">🍰</div>
+                <h3>Gourmet Cakes</h3>
+                <p>Decadent celebratory desserts & sweets.</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- ----------------------------------------SIDE FEATURE----------------------------------------------->
+    <section class="side">
+        <div class="left">
+            <img src="images/side.jpg" alt="Gourmet food selection">
+        </div>
+        <div class="right">
+            <h2>Taste the Extraordinary</h2>
+            <p>
+                Discover deliciousness with new culinary finds added every week. From small-batch chocolates and traditionally cured charcuterie to innovative preserves and rare European cheeses, we bring the world's most vibrant flavors right to your table.
+            </p>
+            <div class="side_btn">
+                <a href="summer.html"><i class="fa fa-fire"></i> SHOP THE SALE</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ----------------------------------------PRODUCTS SECTION------------------------------------------->
+    <section class="product">
+        <h2>Featured Delicacies & Best Sellers</h2>
+        <div class="product_container" data-product-list>
+            <!-- Dynamically populated by site.js from /api/products, with fallback -->
+            <div class="item product-card">
+                <div class="item_img">
+                    <img src="images/char.jpg" alt="The Charcuterie Collection">
+                    <span class="sale-badge">SALE</span>
+                </div>
+                <div class="item_content">
+                    <div class="product-category-tag">Cured Meats</div>
+                    <h3>THE CHARCUTERIE COLLECTION</h3>
+                    <p>A carefully selected collection for charcuterie lovers.</p>
+                    <div class="price-container">
+                        <span class="current-price">₹1,499</span>
+                        <span class="original-price">₹1,899</span>
+                    </div>
+                    <button type="button" class="add-to-cart" data-add-to-cart="charcuterie-collection" data-product-name="The Charcuterie Collection">
+                        <i class="fa fa-shopping-basket"></i> ADD TO CART
+                    </button>
+                </div>
+            </div>
+
+            <div class="item product-card">
+                <div class="item_img">
+                    <img src="images/bacon.jpg" alt="Soft Pretzel Pairing Club">
+                </div>
+                <div class="item_content">
+                    <div class="product-category-tag">Specialty Foods</div>
+                    <h3>SOFT PRETZEL PAIRING CLUB</h3>
+                    <p>The ultimate Philly pretzel experience, delivered monthly.</p>
+                    <div class="price-container">
+                        <span class="current-price">₹899</span>
+                    </div>
+                    <button type="button" class="add-to-cart" data-add-to-cart="pretzel-pairing-club" data-product-name="Soft Pretzel Pairing Club">
+                        <i class="fa fa-shopping-basket"></i> ADD TO CART
+                    </button>
+                </div>
+            </div>
+
+            <div class="item product-card">
+                <div class="item_img">
+                    <img src="images/hot.jpg" alt="Hot Sauce Gift Box">
+                </div>
+                <div class="item_content">
+                    <div class="product-category-tag">Specialty Foods</div>
+                    <h3>HOT SAUCE GIFT BOX</h3>
+                    <p>A fiery, flavor-filled quintet for adventurous heat lovers.</p>
+                    <div class="price-container">
+                        <span class="current-price">₹699</span>
+                    </div>
+                    <button type="button" class="add-to-cart" data-add-to-cart="hot-sauce-gift-box" data-product-name="Hot Sauce Gift Box">
+                        <i class="fa fa-shopping-basket"></i> ADD TO CART
+                    </button>
+                </div>
+            </div>
+
+            <div class="item product-card">
+                <div class="item_img">
+                    <img src="images/cake.jpg" alt="Appetizing Cakes">
+                </div>
+                <div class="item_content">
+                    <div class="product-category-tag">Cakes</div>
+                    <h3>APPETIZING CAKES</h3>
+                    <p>Delicious cakes made for celebrations and sweet cravings.</p>
+                    <div class="price-container">
+                        <span class="current-price">₹999</span>
+                    </div>
+                    <button type="button" class="add-to-cart" data-add-to-cart="appetizing-cakes" data-product-name="Appetizing Cakes">
+                        <i class="fa fa-shopping-basket"></i> ADD TO CART
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ----------------------------------------TEAM / STORY----------------------------------------------->
+    <section class="team">
+        <h2>Behind Our Culinary Legacy</h2>
+        <div class="team_container">
+            <div class="team_video">
+                <video controls poster="images/pic1.jpg">
+                    <source src="images/Restaurant food cinematic video advertisement.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <div class="team_content">
+                <p><strong>We provide extraordinary food experiences, inspired by our heritage. Also, we just really love cheese.</strong></p>
+                <br>
+                <p>We are a pioneering specialty food retailer and importer that began with a modest shop in the iconic Philadelphia Italian Market in 1989. Today, we employ more than 350 proud team members and have evolved into a community-driven enterprise with retail locations, catering, import, and direct e-commerce delivery across the nation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ----------------------------------------FEEDBACK / REVIEWS----------------------------------------->
+    <section class="feed">
+        <h2>Leave a Customer Review</h2>
+        <div class="feed_form">
+            <form id="review-form">
+                <input type="text" name="Name" placeholder="Your Name" required><br>
+                <input type="email" name="Email" placeholder="Your Email Address" required><br>
+                <input type="text" name="Number" placeholder="Contact Number (Optional)"><br>
+                <textarea rows="4" name="Review" placeholder="Share your culinary experience with us..." required></textarea><br>
+                <button type="submit">Submit Your Review</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- --------------------------------------------FOOTER-------------------------------------------------------->
+    <footer>
+        <div class="footer_logo">
+            <a href="index.html"><img src="images/logo.png" alt="Culinary King Logo" width="220"></a>
+        </div>
+        <div class="pages">  
+            <h3>Customer Care</h3>
+            <a href="about.html">About Us</a>|
+            <a href="summer.html">Summer Sale</a>|
+            <a href="catering.html">Catering</a>|
+            <a href="contact.html">Contact</a>|
+            <a href="orders.html">My Orders</a>
+        </div>
+        <div class="doc">
+            <h3>Documents</h3>
+            <a href="legal.html#privacy">Privacy Policy</a>|
+            <a href="legal.html#terms">Terms of Use</a>|
+            <a href="legal.html#refund">Refund Policy</a>
+        </div>
+        <div class="social">
+            <h3>Follow Us</h3>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener"><i class="fa fa-facebook"></i></a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener"><i class="fa fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener"><i class="fa fa-instagram"></i></a>
+            <a href="https://twitter.com/" target="_blank" rel="noopener"><i class="fa fa-twitter"></i></a>
+        </div>
+        <hr>
+        <p>Copyright &copy; 2026 Culinary King. All rights reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js" integrity="sha384-aJ21OjlMXNL5UyIl/XNwTMqvzeRMZH2w8c5cRVpzpU8Y5bApTppSuUkhZXN0VxHd" crossorigin="anonymous"></script>
+    <script>
+        const reviewForm = document.getElementById('review-form');
+        if (reviewForm) {
+            reviewForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                alert('Thank you for your valuable feedback! Your review has been submitted.');
+                reviewForm.reset();
+            });
+        }
+    </script>
+    <script src="js/auth.js"></script>
+    <script src="js/site.js"></script>
+</body>
+</html>
