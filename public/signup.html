@@ -4,25 +4,139 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Culinary King | Sign Up</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="auth-page">
-    <main class="auth-card">
-        <a class="auth-logo" href="index.html"><img src="images/logo.png" alt="Culinary King"></a>
-        <h1>Create your account</h1>
-        <p>Save your details for a quicker Culinary King experience.</p>
-        <form id="signup-form" novalidate>
-            <label for="signup-name">Full name</label>
-            <input id="signup-name" name="name" type="text" autocomplete="name" required>
-            <label for="signup-email">Email address</label>
-            <input id="signup-email" name="email" type="email" autocomplete="email" required>
-            <label for="signup-password">Password</label>
-            <input id="signup-password" name="password" type="password" minlength="8" autocomplete="new-password" required>
-            <p class="auth-message" id="signup-message" role="alert"></p>
-            <button type="submit">Create Account</button>
-        </form>
-        <p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
+    <!-- Top Navigation Bar -->
+    <header class="auth-top-bar">
+        <a class="auth-brand-link" href="index.html">
+            <img src="images/logo.png" alt="Culinary King">
+        </a>
+        <a href="index.html" class="auth-back-btn">
+            <i class="fa fa-arrow-left"></i> Back to Store
+        </a>
+    </header>
+
+    <!-- Main Authentication Container -->
+    <main class="auth-container-wrapper">
+        <div class="auth-card-split">
+            <!-- Left Gourmet Showcase Visual Pane -->
+            <section class="auth-visual-pane signup-visual">
+                <div class="auth-visual-overlay-decor"></div>
+                
+                <div class="auth-visual-header">
+                    <span class="auth-gold-badge">
+                        <i class="fa fa-cutlery"></i> Epicurean Membership
+                    </span>
+                    <h2>Join the Culinary King Connoisseur Circle.</h2>
+                    <p>Create your private account to unlock express refrigerated checkout, personalized artisan recommendations, and seasonal tasting releases.</p>
+                    
+                    <div class="auth-perks-list">
+                        <div class="auth-perk-item">
+                            <div class="auth-perk-icon"><i class="fa fa-bolt"></i></div>
+                            <div class="auth-perk-text">
+                                <strong>Express One-Click Reordering</strong>
+                                <span>Save your favorite charcuterie & gourmet pairings.</span>
+                            </div>
+                        </div>
+                        <div class="auth-perk-item">
+                            <div class="auth-perk-icon"><i class="fa fa-gift"></i></div>
+                            <div class="auth-perk-text">
+                                <strong>Member Exclusive Reserves</strong>
+                                <span>Early access to limited holiday batches and vintage boxes.</span>
+                            </div>
+                        </div>
+                        <div class="auth-perk-item">
+                            <div class="auth-perk-icon"><i class="fa fa-clock-o"></i></div>
+                            <div class="auth-perk-text">
+                                <strong>Live Courier Tracking</strong>
+                                <span>Real-time delivery status for every feast.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Purveyor Endorsement Quote -->
+                <div class="auth-quote-card">
+                    <div class="auth-quote-stars">★★★★★</div>
+                    <p class="auth-quote-text">"Creating an account took 30 seconds. Seamless ordering, immaculate packaging, and the finest artisanal cheese anywhere."</p>
+                    <div class="auth-quote-author">
+                        <div class="auth-quote-avatar">MK</div>
+                        <div class="auth-quote-info">
+                            <strong>Marcus Kendrick</strong>
+                            <span>Gourmet Food Critic</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Right Interactive Form Pane -->
+            <section class="auth-form-pane">
+                <div class="auth-form-header">
+                    <span class="auth-badge-tiny"><i class="fa fa-user-plus"></i> New Member Registration</span>
+                    <h1>Create your account</h1>
+                    <p>Save your details for a quicker Culinary King experience.</p>
+                </div>
+
+                <form id="signup-form" novalidate>
+                    <div class="auth-field-group">
+                        <label class="auth-field-label" for="signup-name">Full name</label>
+                        <div class="auth-input-container">
+                            <i class="fa fa-user auth-input-icon"></i>
+                            <input id="signup-name" class="auth-input" name="name" type="text" autocomplete="name" placeholder="Alexander Hamilton" required>
+                        </div>
+                    </div>
+
+                    <div class="auth-field-group">
+                        <label class="auth-field-label" for="signup-email">Email address</label>
+                        <div class="auth-input-container">
+                            <i class="fa fa-envelope auth-input-icon"></i>
+                            <input id="signup-email" class="auth-input" name="email" type="email" autocomplete="email" placeholder="alex@example.com" required>
+                        </div>
+                    </div>
+
+                    <div class="auth-field-group">
+                        <label class="auth-field-label" for="signup-password">Password</label>
+                        <div class="auth-input-container">
+                            <i class="fa fa-lock auth-input-icon"></i>
+                            <input id="signup-password" class="auth-input has-toggle" name="password" type="password" minlength="8" autocomplete="new-password" placeholder="At least 8 characters" required>
+                            <button type="button" class="auth-toggle-pwd" data-toggle-pwd="signup-password" aria-label="Toggle password visibility">
+                                <i class="fa fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="auth-helper-row">
+                        <label class="auth-checkbox-label">
+                            <input type="checkbox" name="newsletter" checked>
+                            <span>Receive seasonal gourmet alerts & sales</span>
+                        </label>
+                    </div>
+
+                    <p class="auth-message" id="signup-message" role="alert"></p>
+
+                    <button type="submit" class="auth-submit-btn" id="signup-submit-btn">
+                        <span>Create Account</span>
+                        <i class="fa fa-arrow-right"></i>
+                    </button>
+                </form>
+
+                <div class="auth-divider">
+                    <span>ALREADY REGISTERED?</span>
+                </div>
+
+                <p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
+
+                <div class="auth-trust-footer">
+                    <span class="auth-trust-pill"><i class="fa fa-lock"></i> 256-Bit SSL</span>
+                    <span class="auth-trust-pill"><i class="fa fa-shield"></i> Strict Privacy</span>
+                    <span class="auth-trust-pill"><i class="fa fa-check-circle"></i> Instant Activation</span>
+                </div>
+            </section>
+        </div>
     </main>
+
     <script src="js/auth-pages.js"></script>
 </body>
 </html>
